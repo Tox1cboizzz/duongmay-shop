@@ -1,0 +1,93 @@
+/* Trang quản trị */
+body.is-admin>.ann,body.is-admin>header.top,body.is-admin>footer,body.is-admin .chat-fab{display:none}
+.adm{display:grid;grid-template-columns:240px minmax(0,1fr);min-height:100vh}
+.adm aside{background:var(--ink);color:var(--bg);padding:20px 14px;position:sticky;top:0;height:100vh;overflow:auto;display:flex;flex-direction:column;gap:4px}
+.adm aside .logo{color:var(--bg);padding:4px 10px 18px;display:block;opacity:1;font-size:23px}.adm aside .logo:hover{background:none}
+.adm aside a{display:flex;gap:12px;align-items:center;padding:11px 12px;border-radius:10px;font-size:14.5px;opacity:.75;transition:all .2s}
+.adm aside a svg{width:18px;height:18px}
+.adm aside a:hover{opacity:1;background:color-mix(in srgb,var(--bg) 10%,transparent)}
+.adm aside a.on{opacity:1;background:var(--bg);color:var(--ink);font-weight:600}
+.adm aside .sp{flex:1}
+.adm .ct{padding:24px clamp(16px,3vw,36px) 60px;background:var(--soft);min-height:100vh}
+.adm .tb{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:22px}
+.adm .tb h1{font-size:28px}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-bottom:18px}
+.kpi{background:var(--card);border-radius:16px;padding:18px 20px;border:1px solid var(--line)}
+.kpi b{display:block;font-size:28px;letter-spacing:-.03em;margin-top:4px}
+.kpi .d{font-size:13px}
+.cardx{background:var(--card);border-radius:16px;padding:20px;border:1px solid var(--line)}
+.cardx h3{margin-bottom:14px}
+.dgrid{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:14px;margin-bottom:14px}
+.chart{display:flex;align-items:flex-end;gap:3px;height:220px;padding-top:10px;border-bottom:1px solid var(--line)}
+.chart div{flex:1;background:var(--ink);border-radius:4px 4px 0 0;position:relative;min-height:2px;transition:background .2s;cursor:default}
+.chart div:hover{background:var(--acc)}
+.chart div:hover::after{content:attr(data-t);position:absolute;bottom:100%;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--bg);font-size:12px;padding:4px 8px;border-radius:6px;white-space:nowrap;margin-bottom:6px;z-index:2}
+.chart div.today{background:var(--acc)}
+.cx{display:flex;justify-content:space-between;font-size:12px;color:var(--mut);margin-top:6px}
+.hb{display:grid;gap:10px}
+.hb div{font-size:14px}
+.hb span{display:block;height:8px;border-radius:4px;background:var(--line);margin-top:4px;overflow:hidden}
+.hb span i{display:block;height:100%;background:var(--ink);border-radius:4px}
+table.t{width:100%;border-collapse:collapse;font-size:14px;background:var(--card)}
+.t th{text-align:left;font-weight:600;color:var(--mut);font-size:13px;padding:12px 10px;border-bottom:1px solid var(--line);white-space:nowrap}
+.t td{padding:10px;border-bottom:1px solid var(--line);vertical-align:middle}
+.t tr:hover td{background:var(--soft)}
+.t img{width:44px;height:55px;object-fit:cover;border-radius:6px}
+.tw{background:var(--card);border-radius:16px;border:1px solid var(--line);overflow:hidden}
+.tw .scroll{max-height:none}
+.af{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.af .in{min-height:42px;width:auto;flex:1 1 200px;max-width:320px}
+.af select.in{flex:0 1 200px}
+.vt input,.vt select{min-height:38px;border:1px solid var(--line);border-radius:8px;padding:0 8px;width:100%;background:var(--card);font-size:15px}
+.vt td{padding:4px}
+.imgs{display:flex;gap:8px;flex-wrap:wrap}
+.imgs figure{margin:0;position:relative;width:70px}
+.imgs img{width:70px;height:88px;object-fit:cover;border-radius:8px}
+.imgs button{position:absolute;top:-6px;right:-6px;width:22px;height:22px;border-radius:50%;border:0;background:var(--acc);color:#fff;cursor:pointer;font-size:12px}
+.up{width:70px;height:88px;border:1.5px dashed var(--line);border-radius:8px;display:grid;place-items:center;cursor:pointer;color:var(--mut);font-size:24px}
+.pos{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:14px}
+.posg{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px}
+.posg button{border:1px solid var(--line);background:var(--card);border-radius:12px;padding:8px;text-align:left;cursor:pointer;transition:border-color .2s}
+.posg button:hover{border-color:var(--ink)}
+.posg img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:8px;margin-bottom:6px}
+.mtop{display:none}
+@media(max-width:900px){.adm{grid-template-columns:minmax(0,1fr)}.adm aside{position:fixed;z-index:70;width:260px;transform:translateX(-100%);transition:transform .35s var(--ease)}.adm aside.on{transform:none}.mtop{display:grid}.kpis{grid-template-columns:1fr 1fr}.dgrid,.pos{grid-template-columns:minmax(0,1fr)}}
+
+/* Trang shipper (ưu tiên điện thoại) */
+body.is-shipper>.ann,body.is-shipper>header.top,body.is-shipper>footer,body.is-shipper .chat-fab{display:none}
+body.is-shipper{background:var(--soft)}
+.spw{max-width:760px;margin:0 auto;padding:0 14px 60px}
+.sptop{display:flex;align-items:center;gap:10px;padding:14px 0;position:sticky;top:0;background:var(--soft);z-index:5;flex-wrap:wrap}
+.sphero{background:var(--ink);color:var(--bg);border-radius:20px;padding:22px;margin-top:4px}
+.sphero h2{font-size:26px;margin:2px 0 4px}
+.sphero .mut{color:color-mix(in srgb,var(--bg) 65%,transparent)}
+.kp4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:10px 0 14px}
+.kp4 div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;text-align:center}
+.kp4 b{display:block;font-size:20px;letter-spacing:-.02em;overflow-wrap:anywhere}
+.kp4 span{font-size:12.5px;color:var(--mut)}
+.kp3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.kp3 b{display:block;font-size:26px}
+.sptabs{position:sticky;top:66px;z-index:4;background:var(--soft);padding:6px 0}
+.sc{background:var(--card);border:1px solid var(--line);border-radius:18px;margin-bottom:12px;overflow:hidden;animation:pin .4s var(--ease)}
+.sch{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:12px 16px;border-bottom:1px solid var(--line)}
+.scb{padding:14px 16px;display:grid;gap:10px}
+.cod{background:var(--soft);border-radius:12px;padding:10px 14px;font-size:15px}
+.cod.y{background:color-mix(in srgb,var(--warn) 14%,transparent);color:var(--warn)}
+.cod.y b{font-size:19px}
+@media(max-width:520px){.kp4{grid-template-columns:1fr 1fr}.sptabs{top:0;position:static}}
+/* phân công */
+.dsec{margin-bottom:26px}
+.dsec h3{display:flex;align-items:center;gap:8px;margin-bottom:10px}
+.dsec h3 .badge{font-size:12px}
+.t select.in{min-height:38px;font-size:14px;width:auto;max-width:240px}
+
+/* Đăng nhập shipper */
+.splogin{min-height:100vh;display:grid;place-items:center;padding:24px 16px;background:var(--ink);color:var(--bg)}
+.spl-card{width:min(420px,100%);text-align:center;display:grid;gap:10px}
+.spl-card .in{background:transparent;color:var(--bg);border-color:color-mix(in srgb,var(--bg) 25%,transparent)}
+.spl-card .in:focus{border-color:var(--bg)}
+.spl-card .demo{background:color-mix(in srgb,var(--bg) 8%,transparent)}
+.spl-ic{width:72px;height:72px;border-radius:22px;background:var(--acc);color:#fff;display:grid;place-items:center;margin:18px auto 6px}
+.spl-ic svg{width:36px;height:36px}
+.spl-card h1{font-size:34px}
+.spl-sub{margin:0 0 14px;opacity:.7}

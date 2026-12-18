@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Đường May — Cửa hàng thời trang</title>
+<meta name="claude:search" content="Website bán quần áo hoàn chỉnh của một thương hiệu thời trang Việt: trang chủ có banner, danh mục, hàng mới, bán chạy, lookbook; cửa hàng có bộ lọc màu, size, giá; trang sản phẩm có chọn màu và size, giỏ hàng, mã giảm giá, thanh toán COD hoặc VNPay mô phỏng, đơn hàng, đánh giá, tài khoản VIP và trang quản trị. Giao diện trắng đen với điểm nhấn đỏ rượu, ảnh lớn và chuyển động mượt, giống một shop thời trang trực tuyến thật.">
+<meta name="description" content="Đường May — quần tây, áo khoác, sơ mi và thời trang nữ. Miễn phí vận chuyển đơn từ 499.000đ, đổi size 30 ngày.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%228%22 fill=%22%23141414%22/%3E%3Ccircle cx=%2223%22 cy=%2223%22 r=%224%22 fill=%22%238c1c2b%22/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+<div class="ann"><span>Miễn phí vận chuyển cho đơn từ 499.000đ · Đổi size miễn phí trong 30 ngày · Nhập CHAOBAN giảm 50.000đ</span></div>
+<header class="top"><div class="wrap hd">
+  <button class="ib burger" id="menuBtn" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <a href="#home" class="logo" aria-label="Trang chủ Đường May">đường may<i>.</i></a>
+  <nav class="main" aria-label="Danh mục chính">
+    <a href="#shop-new">Hàng mới</a><a href="#shop-nam">Nam</a><a href="#shop-nu">Nữ</a><a href="#shop-quan-tay">Quần tây</a><a href="#shop-ao-khoac">Áo khoác</a><a href="#vouchers">Ưu đãi</a><a href="#shop-sale" class="sale">Sale</a>
+  </nav>
+  <div class="acts">
+    <button class="ib" id="searchBtn" aria-label="Tìm kiếm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+    <a class="ib" id="acctBtn" href="#login" aria-label="Tài khoản"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></a>
+    <a class="ib" href="#wishlist" aria-label="Yêu thích"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></a>
+    <a class="ib" id="cartBtn" href="#cart" aria-label="Giỏ hàng"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M5 8h14l-1 13H6z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span class="cnt" id="cartCnt" style="display:none">0</span></a>
+  </div>
+</div></header>
+
+<main id="app"><div class="wrap" style="padding:40px 0"><div class="sk" style="height:60vh;border-radius:22px"></div></div></main>
+
+<footer><div class="wrap">
+  <div class="fg">
+    <div><div class="logo">đường may<i>.</i></div><p class="mut small" style="max-width:300px">Quần tây, áo khoác và trang phục hằng ngày, may kỹ từng đường chỉ.</p>      <div class="pay"><span>COD</span><span>VNPay</span><span>NCB</span><span>Eximbank</span><span>Chuyển khoản</span></div></div>
+    <div><h4>Mua sắm</h4><a href="#shop-new">Hàng mới về</a><a href="#shop-quan-tay">Quần tây</a><a href="#shop-ao-khoac">Áo khoác</a><a href="#shop-thoi-trang-nu">Thời trang nữ</a><a href="#shop-sale">Đang giảm giá</a></div>
+    <div><h4>Hỗ trợ</h4><a href="#orders">Tra cứu đơn hàng</a><a href="#vouchers">Kho voucher</a><a href="#contact">Liên hệ</a><a href="#about">Chính sách đổi trả</a></div>
+    <div><h4>Về chúng tôi</h4><a href="#about">Câu chuyện thương hiệu</a><a href="#contact">Hệ thống cửa hàng</a><a href="#admin" id="mAdmin" style="display:none">Trang quản trị</a><a href="#shipper-login">Đăng nhập shipper</a></div>
+  </div>
+  <div class="small mut" style="border-top:1px solid var(--line);margin-top:36px;padding-top:20px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap"><span>© 2026 Đường May.</span><span>Hotline và địa chỉ cửa hàng: cập nhật trong trang Liên hệ</span></div>
+</div></footer>
+
+<!-- overlays -->
+<div class="ov" id="ov" data-close></div>
+<aside class="drawer" id="cartDrawer" aria-label="Giỏ hàng"><div class="dh"><h3>Giỏ hàng</h3><button class="ib" data-close aria-label="Đóng"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div><div class="db" id="cartBody"></div><div class="df" id="cartFoot"></div></aside>
+<aside class="drawer left" id="menuDrawer" aria-label="Menu"><div class="dh"><a href="#home" class="logo">đường may<i>.</i></a><button class="ib" data-close aria-label="Đóng"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <div class="db mnav"><a href="#shop-new">Hàng mới</a><a href="#shop-nam">Thời trang nam</a><a href="#shop-nu">Thời trang nữ</a><a href="#shop-quan-tay">Quần tây</a><a href="#shop-ao-khoac">Áo khoác</a><a href="#shop-sale" style="color:var(--acc)">Sale</a><a href="#vouchers">Ưu đãi</a><a href="#orders">Đơn hàng của tôi</a><a href="#account">Tài khoản</a><a href="#about">Giới thiệu</a><a href="#contact">Liên hệ</a></div></aside>
+<aside class="drawer left" id="filterDrawer" aria-label="Bộ lọc"><div class="dh"><h3>Bộ lọc</h3><button class="ib" data-close aria-label="Đóng"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div><div class="db" id="fDrawerBody"></div><div class="df"><button class="btn block" data-close>Xem kết quả</button></div></aside>
+<div class="search-pop" id="searchPop"><div class="wrap" style="max-width:820px"><form id="searchForm" style="display:flex;gap:10px;align-items:center"><input class="in" id="sq" placeholder="Tìm quần tây, áo khoác, hoodie…" aria-label="Tìm kiếm" autocomplete="off"><button type="button" class="ib" data-close aria-label="Đóng"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button></form><div class="sres" id="sres"></div></div></div>
+<div class="modal" id="modal" role="dialog" aria-modal="true"><div class="box"></div></div>
+<div class="toasts" aria-live="polite"></div>
+
+<button class="chat-fab" id="chatFab" aria-label="Chat tư vấn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg></button>
+<div class="chat" id="chat" aria-label="Chat tư vấn"><div class="ch"><div><b>Tư vấn Đường May</b><div class="small" style="color:var(--ok)">● Trực tuyến</div></div><button class="ib" id="chatClose" aria-label="Đóng chat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <div class="cb" id="chatBody"></div><div class="qs" id="chatQs"></div>
+  <form id="chatForm"><input class="in" id="chatIn" placeholder="Nhập câu hỏi…" aria-label="Tin nhắn" autocomplete="off" style="min-height:44px"><button class="btn sm" aria-label="Gửi" style="min-height:44px">Gửi</button></form></div>
+
+<script src="js/store.js"></script>
+<script src="js/admin.js"></script>
+<script src="js/shipper.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
